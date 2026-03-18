@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HotelVista - Find Your Perfect Stay</title>
+    <meta name="description" content="Book your perfect hotel room with HotelVista. Enjoy luxury and comfort.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="container navbar">
+            <div class="logo">
+                <i class="fas fa-hotel"></i>
+                <h2>Hotel<span>Vista</span></h2>
+            </div>
+            
+            <nav class="nav-links" id="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#rooms">Rooms</a>
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            
+            <div class="menu-btn" id="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search / Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <h1>Experience Luxury & Comfort</h1>
+            <p>Book your perfect getaway with our premium hotel selections around the world.</p>
+            
+            <!-- Search Form -->
+            <div class="search-box">
+                <form id="booking-form">
+                    <div class="input-group">
+                        <label for="location"><i class="fas fa-map-marker-alt"></i> Location</label>
+                        <input type="text" id="location" placeholder="Where are you going?" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="check-in"><i class="far fa-calendar-alt"></i> Check-in</label>
+                        <input type="date" id="check-in" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="check-out"><i class="far fa-calendar-check"></i> Check-out</label>
+                        <input type="date" id="check-out" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="guests"><i class="fas fa-user-friends"></i> Guests</label>
+                        <select id="guests">
+                            <option value="1">1 Adult</option>
+                            <option value="2" selected>2 Adults</option>
+                            <option value="3">3 Adults</option>
+                            <option value="4">4 Adults</option>
+                            <option value="family">Family Package</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary search-btn">Search</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features / Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Premium Services</h2>
+                <p>Enjoy the best amenities designed for your comfort.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-wifi"></i>
+                    <h3>Free High-Speed WiFi</h3>
+                    <p>Stay connected with high-speed internet access available in all rooms.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-swimming-pool"></i>
+                    <h3>Swimming Pool</h3>
+                    <p>Relax and unwind at our temperature-controlled outdoor pool.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Fine Dining</h3>
+                    <p>Experience exquisite cuisines prepared by world-class chefs.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-spa"></i>
+                    <h3>Spa & Massage</h3>
+                    <p>Rejuvenate your mind and body with our exclusive spa treatments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Room Cards Section -->
+    <section class="rooms" id="rooms">
+        <div class="container">
+            <div class="section-header">
+                <h2>Explore Our Rooms</h2>
+                <p>Choose from our wide variety of rooms and suites.</p>
+            </div>
+            
+            <div class="rooms-grid">
+                <!-- Room 1 -->
+                <div class="room-card">
+                    <div class="room-img" style="background-image: url('https://images.unsplash.com/photo-1611892440504-42a792e24d32');">
+                        <span class="badge">Popular</span>
+                    </div>
+                    <div class="room-content">
+                        <div class="room-header">
+                            <h3>Deluxe Ocean View</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(4.8)</span>
+                            </div>
+                        </div>
+                        <p class="room-desc">Spacious room with a breathtaking view of the ocean, complete with a king-size bed and private balcony.</p>
+                        <div class="room-amenities">
+                            <span><i class="fas fa-bed"></i> 1 King Bed</span>
+                            <span><i class="fas fa-bath"></i> 1 Bath</span>
+                            <span><i class="fas fa-vector-square"></i> 40 m²</span>
+                        </div>
+                        <div class="room-footer">
+                            <div class="price">
+                                <h4>₹4,500<span>/night</span></h4>
+                            </div>
+                            <button class="btn btn-secondary book-btn" data-room="Deluxe Ocean View">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 2 -->
+                <div class="room-card">
+                    <div class="room-img" style="background-image: url('https://images.unsplash.com/photo-1582719508461-905c673771fd');">
+                        <span class="badge" style="background:var(--secondary-color);">Luxury</span>
+                    </div>
+                    <div class="room-content">
+                        <div class="room-header">
+                            <h3>Executive Suite</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(5.0)</span>
+                            </div>
+                        </div>
+                        <p class="room-desc">Ultimate luxury and privacy. Features a separate living area, premium amenities, and stunning views.</p>
+                        <div class="room-amenities">
+                            <span><i class="fas fa-bed"></i> 1 King Bed</span>
+                            <span><i class="fas fa-bath"></i> 2 Bath</span>
+                            <span><i class="fas fa-vector-square"></i> 75 m²</span>
+                        </div>
+                        <div class="room-footer">
+                            <div class="price">
+                                <h4>₹12,000<span>/night</span></h4>
+                            </div>
+                            <button class="btn btn-secondary book-btn" data-room="Executive Suite">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 3 -->
+                <div class="room-card">
+                    <div class="room-img" style="background-image: url('https://images.unsplash.com/photo-1596394516093-501ba68a0ba6');"></div>
+                    <div class="room-content">
+                        <div class="room-header">
+                            <h3>Cozy Standard Room</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span>(4.2)</span>
+                            </div>
+                        </div>
+                        <p class="room-desc">Perfect for solo travelers or couples. Comfortable setup with all essential modern amenities.</p>
+                        <div class="room-amenities">
+                            <span><i class="fas fa-bed"></i> 1 Queen Bed</span>
+                            <span><i class="fas fa-bath"></i> 1 Bath</span>
+                            <span><i class="fas fa-vector-square"></i> 25 m²</span>
+                        </div>
+                        <div class="room-footer">
+                            <div class="price">
+                                <h4>₹2,800<span>/night</span></h4>
+                            </div>
+                            <button class="btn btn-secondary book-btn" data-room="Cozy Standard Room">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container footer-content">
+            <div class="footer-widget brand-info">
+                <div class="logo" style="color:white; margin-bottom: 20px;">
+                    <i class="fas fa-hotel"></i>
+                    <h2>Hotel<span style="color:var(--primary-color);">Vista</span></h2>
+                </div>
+                <p>Your perfect stay companion. We strive to provide the best hospitality experience combining comfort, luxury, and affordability.</p>
+            </div>
+            
+            <div class="footer-widget quick-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#rooms">Rooms</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-widget contact-info">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Vista Boulevard, Mumbai, MH 400001, India</li>
+                    <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
+                    <li><i class="fas fa-envelope"></i> bookings@hotelvista.com</li>
+                </ul>
+            </div>
+            
+            <div class="footer-widget newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe for exclusive offers and updates.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your Email Address" required>
+                    <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                </form>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 HotelVista. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
